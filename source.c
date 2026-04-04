@@ -5,15 +5,14 @@
 #define READ_SIZE 8
 
 
-
 int main() 
 {
 	FILE* fptr;
-	char* buffer[PATH_MAX];
+	char buffer[PATH_MAX];
 	char fdata[READ_SIZE];
 	// Get a file path from the user
-	//printf("Enter a file path: ");
-	//fgets(buffer, PATH_MAX, stdin);
+	printf("Enter a file path: ");
+	fgets(buffer, PATH_MAX, stdin);
 
 	//Opening file in read binary mode
 	if (fopen_s(&fptr, "C:\\Users\\adren\\Desktop\\shalom.txt", "rb") != 0) {
