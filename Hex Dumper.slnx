@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Hex Dumper.vcxproj" />
+  <Project Path="Hex Dumper.vcxproj" Id="25c179e7-7c0b-469f-8c40-def7347660b3" />
 </Solution>
